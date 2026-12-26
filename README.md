@@ -1,5 +1,3 @@
-# OIBSIP
-Oasis Infobyte Internship Projects – Data Analytics
 # OIBSIP – Oasis Infobyte Internship Projects
 
 Welcome to my **Oasis Infobyte Internship – Data Analytics** repository.
